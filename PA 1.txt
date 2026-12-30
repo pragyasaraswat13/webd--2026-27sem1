@@ -1,0 +1,59 @@
+
+    </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 align="center">Biodata</h1>
+<br>
+
+
+<table>
+    <tr>
+        <td>
+            <img src="C:\Users\saras\Downloads\pragya.jpg" height="200" width="250">
+        </td>
+        <td>
+            <p>Name = PRAGYA SARASWAT</p>
+            <p>Admission No. = 2026B03110126</p>
+            <p>Branch = ECE</p>
+            <p>Contact No. = 7815XXXXX</p>
+        </td>
+    </tr>
+</table>
+
+
+<table>
+    <tr>
+        <td valign="top">
+            <h3>Expert:</h3>
+        </td>
+
+        <td>
+            <table border="1">
+                <tr>
+                    <th>Language</th>
+                    <th>Skill</th>
+                </tr>
+                <tr>
+                    <td>C</td>
+                    <td>Monitor</td>
+                </tr>
+                <tr>
+                    <td>C++</td>
+                    <td>..</td>
+                </tr>
+                <tr>
+                    <td>...</td>
+                    <td>Sports</td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    </table>
+</body>
+</html>
