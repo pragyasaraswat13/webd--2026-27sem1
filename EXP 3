@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3 align="center"><b>NAME-PRAGYA SARASWAT</b></h3>
+    <h3 align="center"><b>ADMISSION NO.-2026B03110126</b></h3>
+
+    <table border="3">
+         <tr>     
+            <td>     
+            <h4 align="center">College Timetable ECE Department</h4>   
+    <table border="1"> 
+        <tr>
+            <th rowspan="2" align="center" >time day</th>
+            <th>I</th>
+            <th>II</th>
+            <th>III</th>
+            <th>IV</th>
+            <th>V</th>
+            <th>VI</th>
+            <th>VII</th>
+            <th>VIII</th>
+            <th>IX</th>
+        </tr>
+        <tr>
+             <!--<th>time day</th>-->
+            <th>08:50-09:40</th>
+            <th>09:40-10:30</th>
+            <th>10:40-11:30</th>
+            <th>11:30-12:20</th>
+            <th>12:20-01:10</th>
+            <th>01:10-02:00</th>
+            <th>02:00-02:50</th>
+            <th>02:50-03:40</th>
+            <th>03:40-04:30</th>
+
+        </tr>
+        <tr>
+            <th>Monday</th>
+            <td colspan="2" align="center" >Digital manufacturing lab</td>
+            <td>maths</td>
+            <td>mechanical engg</td>
+            <td rowspan="6" align="center" >lunch</td>
+            <td>C++</td>
+            <td>maths</td>
+            <td>Electronics</td>
+            <td>soft skill</td>
+        </tr>
+        <tr>
+            <th>Tuesday</th>
+            <td colspan="2" align="center">web development lab </td>
+            <td>C++</td>
+            <td>maths</td>
+            <td>Electronics</td>
+            <td>design thinking</td>
+            <td>maths</td>
+            <td>mechanical</td>
+        </tr>
+        <tr>
+            <th>Wednesday</th>
+            <td>C++</td>
+            <td>Electronics</td>
+            <td>mechanical</td>
+            <td>maths</td>
+            <td colspan="2" align="center"> soft skill lab</td>
+            <td>mentor-mentee</td>
+            <td>Enjoy</td>
+        </tr>
+        <tr>
+            <th>Thursday</th>
+            <td>mechanical</td>
+            <td>Design thinking</td>
+            <td>Electronics</td>
+            <td>C++</td>
+            <td colspan="2" align="center">electroonics lab</td>
+            <td>Maths</td>
+            <td>soft skil</td>
+        </tr>
+        <tr>
+            <th rowspan="2" align="center">Friday</th>
+            <td rowspan="2" align="center">web development</td>
+            <td rowspan="2" align="center">soft skill</td>
+            <td rowspan="2" align="center">maths</td>
+            <td rowspan="2" align="center">Electronics</td>
+            <td colspan="2" align="center">Group-1 C++ lab</td>
+            <td rowspan="2" align="center">mechanical</td>
+            <td rowspan="2" align="center">Design thinking</td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center">Group-2 C++ lab</td>
+        </tr>  
+    </table>
+</body>
+</html>
